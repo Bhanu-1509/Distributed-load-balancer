@@ -1,0 +1,11 @@
+[2025-10-06 17:19:11.537] [INFO] Starting Load Balancer...
+[2025-10-06 17:19:11.545] [INFO] Added backend server: 127.0.0.1:8081
+[2025-10-06 17:19:11.546] [INFO] Added backend server: 127.0.0.1:8082
+[2025-10-06 17:19:11.547] [INFO] Added backend server: 127.0.0.1:8083
+[2025-10-06 17:19:11.548] [INFO] Added backend server: 127.0.0.1:8084
+[2025-10-06 17:19:11.549] [INFO] Health monitor started
+[2025-10-06 17:19:11.550] [INFO] Load balancer started on port 8080
+[2025-10-06 17:19:11.552] [WARN] Server 127.0.0.1:8081 status changed to HEALTHY
+[2025-10-06 17:19:11.554] [WARN] Server 127.0.0.1:8082 status changed to HEALTHY
+[2025-10-06 17:19:11.556] [WARN] Server 127.0.0.1:8083 status changed to HEALTHY
+[2025-10-06 17:19:11.557] [WARN] Server 127.0.0.1:8084 status changed to HEALTHY

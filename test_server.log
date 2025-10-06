@@ -1,0 +1,8 @@
+nohup: ignoring input
+Starting 4 test backend servers...
+Test server listening on port 8081
+Test server listening on port 8082
+Test server listening on port 8083
+Test server listening on port 8084
+
+Shutting down test server...
